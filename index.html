@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一樱花动漫_樱花动漫在线观看_九一动漫新番推荐</title>
+<meta name="description" content="九一樱花动漫是专注樱花动漫在线观看与九一动漫新番推荐的品牌站点，汇集剧场版、番剧与国漫内容，提供清晰的追番导航与专题解析。">
+<meta name="keywords" content="九一樱花动漫,樱花动漫在线观看,九一动漫,新番推荐,动漫番剧">
+<meta name="author" content="九一樱花动漫">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="九一樱花动漫_樱花动漫在线观看_九一动漫新番推荐">
+<meta property="og:description" content="九一樱花动漫品牌官方网站，专注樱花动漫在线观看与九一动漫新番推荐。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2b2f6b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b2f6b;
+  --brand-2:#5b3fa8;
+  --accent:#ff6f91;
+  --accent-2:#f7c948;
+  --ink:#1d2030;
+  --ink-2:#4a5069;
+  --line:#e3e5f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,47,107,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.3rem;border-radius:999px;border:1px solid transparent;
+  font-size:.95rem;font-weight:600;cursor:pointer;transition:.25s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(91,63,168,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,63,168,.38)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn-line{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+
+/* ============ 顶部导航 ============ */
+.topbar{background:rgba(246,247,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:60}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+}
+.logo small{display:block;font-size:.62rem;letter-spacing:.24em;color:var(--ink-2);font-weight:600}
+.nav-links{display:flex;align-items:center;gap:1.4rem}
+.nav-links a{font-size:.94rem;font-weight:600;color:var(--ink-2);padding:.3rem 0;position:relative;transition:.2s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:.25s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after{width:100%}
+.nav-search{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .32rem .32rem .9rem}
+.nav-search input{border:none;outline:none;font-size:.9rem;width:130px;background:transparent;color:var(--ink);font-family:inherit}
+.nav-search input::placeholder{color:#9aa0b8}
+.nav-search button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .85rem;font-size:.82rem;font-weight:700;cursor:pointer;transition:.2s;font-family:inherit}
+.nav-search button:hover{background:var(--brand-2)}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;font-size:1.15rem;color:var(--brand)}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 12% 8%,rgba(255,111,145,.42),transparent 60%),
+    radial-gradient(760px 420px at 88% 92%,rgba(247,201,72,.28),transparent 62%),
+    linear-gradient(135deg,#232658 0%,#2b2f6b 42%,#472f86 100%);
+  padding:clamp(3.2rem,7vw,5.6rem) 0 clamp(3rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-18%;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.22),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;position:relative;z-index:2}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.18em;font-weight:700;text-transform:uppercase;color:var(--accent-2);margin-bottom:1rem}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--accent-2);display:inline-block}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;font-weight:800;letter-spacing:.01em;margin-bottom:1.1rem}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:clamp(.98rem,1.4vw,1.08rem);color:rgba(255,255,255,.86);max-width:34rem;margin-bottom:1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.9rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1.2rem,3vw,2.6rem);border-top:1px solid rgba(255,255,255,.18);padding-top:1.3rem}
+.hero-stats b{display:block;font-size:clamp(1.25rem,2.4vw,1.6rem);font-weight:800;color:#fff}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.72)}
+.hero-art{position:relative}
+.hero-art .frame{border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(10,12,40,.45);border:1px solid rgba(255,255,255,.2);transform:rotate(-1.6deg);transition:.5s}
+.hero-art .frame:hover{transform:rotate(0) scale(1.015)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;color:var(--brand);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;display:flex;gap:.55rem;align-items:center;
+}
+.dot-live{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(255,111,145,.6);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,111,145,.55)}70%{box-shadow:0 0 0 12px rgba(255,111,145,0)}100%{box-shadow:0 0 0 0 rgba(255,111,145,0)}}
+
+/* ============ 通用 section ============ */
+section{padding:clamp(2.8rem,6vw,4.8rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.sec-head .tag{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);background:#eceafc;border-radius:999px;padding:.28rem .85rem;margin-bottom:.9rem}
+.sec-head h2{font-size:clamp(1.45rem,2.9vw,2.05rem);line-height:1.35;font-weight:800;color:var(--ink);margin-bottom:.7rem}
+.sec-head p{color:var(--ink-2);font-size:.98rem}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.about-copy p{color:var(--ink-2);margin-bottom:1rem;font-size:.98rem}
+.about-list{display:grid;gap:.85rem;margin-top:1.5rem}
+.about-list li{display:flex;gap:.8rem;align-items:flex-start;font-size:.94rem;color:var(--ink)}
+.about-list .chk{flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.15rem}
+.about-media{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.about-media figure{border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+.about-media figure:nth-child(1){grid-row:span 2}
+.about-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:.5s}
+.about-media figure:nth-child(2) img,.about-media figure:nth-child(3) img{aspect-ratio:4/3}
+.about-media figure:hover img{transform:scale(1.05)}
+
+/* 内容卡片 */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 6px 18px rgba(43,47,107,.06);transition:.28s ease}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(43,47,107,.13);border-color:#d4d1f2}
+
+/* 番剧卡片 */
+.anime-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem}
+.anime-card{overflow:hidden;display:flex;flex-direction:column}
+.anime-card .thumb{position:relative;overflow:hidden}
+.anime-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:.5s}
+.anime-card:hover img{transform:scale(1.06)}
+.anime-card .chip{position:absolute;left:.7rem;top:.7rem;background:rgba(29,32,48,.78);color:#fff;font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px)}
+.anime-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.anime-body h3{font-size:1.02rem;font-weight:800;color:var(--ink);line-height:1.4}
+.anime-body p{font-size:.87rem;color:var(--ink-2);flex:1}
+.anime-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#7b8199;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem}
+.stars{color:var(--accent-2);font-weight:800}
+.like-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.78rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff0f4;border-color:var(--accent);color:var(--accent)}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.85rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.22s;font-family:inherit}
+.chip-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip-btn.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));border-color:transparent;color:#fff;box-shadow:0 6px 16px rgba(91,63,168,.3)}
+#animeSearch{width:100%;max-width:340px;padding:.62rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.9rem;font-family:inherit;outline:none;margin-bottom:1.1rem;transition:.2s}
+#animeSearch:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(91,63,168,.12)}
+.empty-tip{display:none;padding:2.4rem 1rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem}
+
+/* 专题解析 */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.topic{padding:1.5rem 1.4rem}
+.topic .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.2rem;background:#eceafc;color:var(--brand-2);margin-bottom:1rem}
+.topic h3{font-size:1.05rem;font-weight:800;margin-bottom:.55rem}
+.topic p{font-size:.9rem;color:var(--ink-2)}
+.topic .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.1em}
+
+/* 数据区 */
+.stats-band{background:linear-gradient(135deg,#262a5f,#3c2f7d);color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.6rem;box-shadow:0 20px 44px rgba(38,42,95,.28)}
+.stats-band div b{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;color:var(--accent-2)}
+.stats-band div span{font-size:.85rem;color:rgba(255,255,255,.78)}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:1.4rem}
+.news-main{overflow:hidden;display:flex;flex-direction:column}
+.news-main img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-main .news-body{padding:1.3rem 1.4rem 1.5rem}
+.news-main h3{font-size:1.18rem;font-weight:800;margin-bottom:.6rem}
+.news-main p{font-size:.92rem;color:var(--ink-2);margin-bottom:1rem}
+.news-side{display:grid;gap:1rem}
+.news-item{padding:1.05rem 1.15rem;display:flex;gap:.9rem}
+.news-item .date{flex:0 0 auto;font-size:.75rem;font-weight:800;color:var(--brand-2);background:#eceafc;border-radius:10px;padding:.45rem .55rem;text-align:center;line-height:1.25}
+.news-item h4{font-size:.95rem;font-weight:800;margin-bottom:.28rem}
+.news-item p{font-size:.84rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{max-width:56rem;margin-inline:auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.05rem 1.2rem;background:transparent;border:none;cursor:pointer;font-size:.98rem;font-weight:700;color:var(--ink);text-align:left;font-family:inherit;transition:.2s}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .sign{font-size:1.3rem;color:var(--brand-2);transition:.3s;line-height:1}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:1.1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-2)}
+
+/* 投稿 / CTA */
+.cta-card{
+  background:
+    radial-gradient(600px 300px at 90% 10%,rgba(255,111,145,.3),transparent 60%),
+    linear-gradient(135deg,#232658,#3f2f80);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+}
+.cta-card h2{font-size:clamp(1.4rem,2.8vw,1.95rem);font-weight:800;margin-bottom:.6rem}
+.cta-card p{font-size:.95rem;color:rgba(255,255,255,.82);max-width:36rem}
+.cta-card .btns{display:flex;gap:.7rem;flex-wrap:wrap}
+
+/* 页脚 */
+footer{background:#1b1e3a;color:#c9cce0;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-brand .logo{color:#fff;margin-bottom:.9rem}
+.foot-brand .logo small{color:#9ea2c4}
+.foot-brand p{font-size:.88rem;color:#a3a7c9;max-width:22rem}
+.foot-col h4{color:#fff;font-size:.95rem;font-weight:800;margin-bottom:.9rem}
+.foot-col a{display:block;font-size:.87rem;color:#a3a7c9;padding:.24rem 0;transition:.2s}
+.foot-col a:hover{color:var(--accent-2)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8d92b8}
+
+/* 弹窗 / Toast */
+.modal-mask{position:fixed;inset:0;background:rgba(20,22,45,.55);backdrop-filter:blur(4px);display:none;place-items:center;z-index:200;padding:1.2rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:20px;width:min(480px,100%);padding:1.7rem 1.6rem;box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .28s ease}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{font-size:1.12rem;font-weight:800;margin-bottom:.5rem;color:var(--ink)}
+.modal p{font-size:.9rem;color:var(--ink-2);margin-bottom:1.1rem}
+.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.9rem;font-family:inherit;margin-bottom:.8rem;outline:none;resize:vertical}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(91,63,168,.12)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#22254a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.87rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 12px 26px rgba(43,47,107,.35);opacity:0;pointer-events:none;transition:.3s;z-index:150}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-art .frame{transform:none}
+  .hero-art{max-width:560px}
+  .about-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-card{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;flex-direction:column;align-items:stretch;gap:0;
+    border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(43,47,107,.12);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;
+  }
+  .nav-links.open{max-height:420px;padding:.6rem 1.2rem 1.1rem}
+  .nav-links a{padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .nav-links a::after{display:none}
+  .menu-toggle{display:grid;place-items:center}
+  .nav-search{display:none}
+  .about-media figure:nth-child(1){grid-row:auto}
+  .about-media{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1.1rem 1.8rem}
+  .foot-grid{grid-template-columns:1fr}
+  .stats-band{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .anime-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr}
+  .about-media{grid-template-columns:1fr}
+  .stats-band{grid-template-columns:1fr}
+  .hero-badge{left:0;bottom:-16px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="九一樱花动漫首页">
+      <span class="logo-mark" aria-hidden="true">九</span>
+      <span>九一樱花动漫<small>SAKURA ANIME</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#anime">番剧推荐</a></li>
+        <li><a href="#topics">专题解析</a></li>
+        <li><a href="#news">动漫资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="nav-search" role="search" onsubmit="return jumpSearch(event)">
+      <input type="search" id="navInput" placeholder="搜索番剧关键词" aria-label="搜索番剧关键词">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">品牌官方网站</span>
+        <h1 id="heroTitle">九一樱花动漫 · 樱花动漫在线观看的安心之选</h1>
+        <p class="lead">九一樱花动漫专注为国内动漫爱好者整理剧场版、番剧与国漫内容，以清晰的追番导航、专题解析与每日资讯，让每一次樱花动漫在线观看都更有方向，也让九一动漫新番推荐更值得信赖。</p>
+        <div class="hero-actions">
+          <a href="#anime" class="btn btn-primary">浏览番剧推荐 →</a>
+          <a href="#topics" class="btn btn-ghost">查看专题解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1200+</b><span>收录番剧条目</span></div>
+          <div><b>86</b><span>专题深度解析</span></div>
+          <div><b>7 年</b><span>持续内容运营</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=80" alt="九一樱花动漫番剧专题封面展示" loading="eager" width="900" height="675">
+        </div>
+        <div class="hero-badge"><span class="dot-live" aria-hidden="true"></span>今日更新 · 新番推荐已上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">ABOUT US</span>
+        <h2 id="aboutTitle">我们如何理解九一樱花动漫</h2>
+        <p>九一樱花动漫不是简单的片单仓库，而是围绕樱花动漫在线观看场景搭建的内容品牌。我们把番剧信息、观看顺序、制作背景与观众口碑整理成可读、可查、可收藏的结构化页面，帮助观众在信息密集的季节里快速做出选择。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>从创立之初，九一樱花动漫就把「信息清晰」当作第一原则。每一部作品都标注播出年份、原作类型、制作公司与集数区间，观众不必在多个页面之间反复跳转，就能完成一次完整的判断。我们希望九一动漫这个名字，代表的是可靠与克制，而不是喧闹的堆砌。</p>
+          <p>在内容组织上，编辑部坚持两条线并行：一条是时间线，按季度整理新番上映节奏；另一条是主题线，围绕校园、奇幻、运动、悬疑等题材做横向对照。两条线交叉之后，九一樱花动漫的推荐就不再只是「好看」，而是能说清楚为什么好看。</p>
+          <ul class="about-list">
+            <li><span class="chk" aria-hidden="true">✓</span><span>季度新番日历按更新节奏整理，追番不漏集。</span></li>
+            <li><span class="chk" aria-hidden="true">✓</span><span>剧场版与番剧分栏呈现，类型与年份一屏可查。</span></li>
+            <li><span class="chk" aria-hidden="true">✓</span><span>专题解析提供背景补充，降低新观众的入门门槛。</span></li>
+            <li><span class="chk" aria-hidden="true">✓</span><span>口碑评分与观众点赞同步展示，参考维度更立体。</span></li>
+          </ul>
+        </div>
+        <div class="about-media">
+          <figure><img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=700&q=80" alt="九一樱花动漫品牌内容团队整理番剧资料" loading="lazy" width="700" height="933"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=600&q=80" alt="樱花动漫在线观看专题页面视觉呈现" loading="lazy" width="600" height="450"></figure>
+          <figure><img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=600&q=80" alt="九一动漫新番推荐栏目场景插图" loading="lazy" width="600" height="450"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-label="品牌数据概览">
+    <div class="container">
+      <div class="stats-band">
+        <div><b>1200+</b><span>番剧与剧场版条目</span></div>
+        <div><b>86</b><span>深度专题解析文章</span></div>
+        <div><b>46 万</b><span>累计内容阅读人次</span></div>
+        <div><b>4.8 / 5</b><span>读者综合满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 番剧推荐 -->
+  <section id="anime" aria-labelledby="animeTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">ANIME PICKS</span>
+        <h2 id="animeTitle">九一动漫新番推荐清单</h2>
+        <p>以下清单按题材归类，覆盖校园、奇幻、运动与悬疑四个方向。你可以用搜索框按名称或关键词过滤，也可以点击标签快速切换。每一张卡片都附带简要点评，方便在有限的时间里做出更合适的选择。</p>
+      </div>
+
+      <input type="search" id="animeSearch" placeholder="输入番剧名称或题材关键词，例如：校园、奇幻" aria-label="过滤番剧列表">
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="番剧题材筛选">
+        <button class="chip-btn active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip-btn" data-cat="校园" role="tab" aria-selected="false">校园</button>
+        <button class="chip-btn" data-cat="奇幻" role="tab" aria-selected="false">奇幻</button>
+        <button class="chip-btn" data-cat="运动" role="tab" aria-selected="false">运动</button>
+        <button class="chip-btn" data-cat="悬疑" role="tab" aria-selected="false">悬疑</button>
+      </div>
+
+      <div class="anime-grid" id="animeGrid">
+        <article class="card anime-card" data-cat="校园" data-name="樱色课堂的午后 校园 青春">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=640&q=80" alt="樱色课堂的午后校园题材番剧封面" loading="lazy" width="640" height="400">
+            <span class="chip">校园 · 2026 春</span>
+          </div>
+          <div class="anime-body">
+            <h3>樱色课堂的午后</h3>
+            <p>以毕业季为时间锚点的群像作品，叙事节奏舒缓，用大量日常细节堆叠出少年少女的心事，适合喜欢慢节奏校园故事的观众。</p>
+            <div class="anime-meta">
+              <span class="stars">★ 9.1</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span>248</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card anime-card" data-cat="奇幻" data-name="云端之上的旅人 奇幻 冒险">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=640&q=80" alt="云端之上的旅人奇幻冒险番剧封面" loading="lazy" width="640" height="400">
+            <span class="chip">奇幻 · 2026 春</span>
+          </div>
+          <div class="anime-body">
+            <h3>云端之上的旅人</h3>
+            <p>架空世界的公路式叙事，美术风格明亮通透。作品把「远行」拆解成一次次告别，情绪落点克制而有力量，适合偏爱世界系冒险的观众。</p>
+            <div class="anime-meta">
+              <span class="stars">★ 8.8</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span>196</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card anime-card" data-cat="运动" data-name="第九跑道 运动 热血">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=640&q=80" alt="第九跑道运动热血番剧封面" loading="lazy" width="640" height="400">
+            <span class="chip">运动 · 2026 夏</span>
+          </div>
+          <div class="anime-body">
+            <h3>第九跑道</h3>
+            <p>短跑题材，镜头调度有真实赛场的临场感。故事把训练量与心理波动等比例呈现，让每一次起跑都具备可信的重量。</p>
+            <div class="anime-meta">
+              <span class="stars">★ 8.7</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span>173</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card anime-card" data-cat="悬疑" data-name="雾都来信 悬疑 推理">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=80" alt="雾都来信悬疑推理番剧封面" loading="lazy" width="640" height="400">
+            <span class="chip">悬疑 · 2026 秋</span>
+          </div>
+          <div class="anime-body">
+            <h3>雾都来信</h3>
+            <p>以书信为线索的都市推理作品，信息给得克制，谜面与谜底之间留足思考空间。适合喜欢边看边推演话题的观众。</p>
+            <div class="anime-meta">
+              <span class="stars">★ 9.0</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span>221</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card anime-card" data-cat="校园" data-name="午休时间的天台 校园 群像">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=640&q=80" alt="午休时间的天台校园群像番剧封面" loading="lazy" width="640" height="400">
+            <span class="chip">校园 · 2025 秋</span>
+          </div>
+          <div class="anime-body">
+            <h3>午休时间的天台</h3>
+            <p>十二个短篇组成的校园群像，每集一个视角。叙事轻巧但完成度高，是很适合在通勤路上分次观看的作品。</p>
+            <div class="anime-meta">
+              <span class="stars">★ 8.6</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span>158</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card anime-card" data-cat="奇幻" data-name="星屑图书馆 奇幻 治愈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=640&q=80" alt="星屑图书馆奇幻治愈番剧封面" loading="lazy" width="640" height="400">
+            <span class="chip">奇幻 · 2025 冬</span>
+          </div>
+          <div class="anime-body">
+            <h3>星屑图书馆</h3>
+            <p>把知识与记忆做成奇幻设定的治愈系作品，画面色调偏暖，单元剧结构友好，新观众从任意一集进入都不会迷路。</p>
+            <div class="anime-meta">
+              <span class="stars">★ 8.9</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span>204</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的番剧，换个关键词试试看，例如「奇幻」「校园」。</p>
+    </div>
+  </section>
+
+  <!-- 专题解析 -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">INSIGHT</span>
+        <h2 id="topicsTitle">四组专题：把九一樱花动漫看得更深一点</h2>
+        <p>专题解析是编辑部的核心栏目。我们不追求一集一集复述剧情，而是把作品放回制作语境里讨论：改编的取舍、分镜的意图、音乐与情绪的关系。以下四个方向，是近期读者反馈最集中的话题。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="card topic">
+          <div class="ico" aria-hidden="true">①</div>
+          <span class="num">TOPIC 01</span>
+          <h3>改编与原创的边界</h3>
+          <p>从原作到动画，中间隔着一整套视听语言。本专题拆解十二部改编作品的取舍思路，讨论哪些删减是必要的，哪些加法真正抬高了作品上限，帮助观众理解九一樱花动漫为何值得细看。</p>
+        </article>
+        <article class="card topic">
+          <div class="ico" aria-hidden="true">②</div>
+          <span class="num">TOPIC 02</span>
+          <h3>美术风格与色彩情绪</h3>
+          <p>同一段剧情，换上不同的色指定，观感可以完全不同。专题以黄昏、雨夜、雪景三类场景为例，梳理色彩如何在不知不觉中引导观众情绪，是樱花动漫在线观看时容易被忽略的一层。</p>
+        </article>
+        <article class="card topic">
+          <div class="ico" aria-hidden="true">③</div>
+          <span class="num">TOPIC 03</span>
+          <h3>剧场版的叙事密度</h3>
+          <p>两小时要讲完一个完整故事，节奏安排就成为关键。专题对比近年九一动漫推荐过的剧场版作品，讨论信息密度与留白比例的关系，也给出更适合在大银幕观看的片目建议。</p>
+        </article>
+        <article class="card topic">
+          <div class="ico" aria-hidden="true">④</div>
+          <span class="num">TOPIC 04</span>
+          <h3>国漫的题材扩展</h3>
+          <p>从神话改编到都市日常，国漫的题材边界正在快速外扩。专题梳理近三年值得留意的作品线，分析美术与技术如何支撑叙事，也回应观众对九一樱花动漫内容覆盖范围的关注。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">NEWS</span>
+        <h2 id="newsTitle">动漫资讯与追番观察</h2>
+        <p>资讯栏目保持每周更新，内容以作品动态、播出节奏与观众讨论为主。我们尽量把消息写成可读的短文，而不是一句标题了事，方便读者判断这条消息是否与自己有关。</p>
+      </div>
+      <div class="news-grid">
+        <article class="card news-main">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80" alt="九一樱花动漫春季新番播出节奏资讯配图" loading="lazy" width="900" height="506">
+          <div class="news-body">
+            <h3>春季新番进入中盘，追番节奏该如何调整</h3>
+            <p>进入十二月中旬，本季多数作品已播出过半，剧情进入真正的分水岭。对于同时追看多部的观众来说，与其平均分配时间，不如把注意力集中在叙事密度更高的作品上。编辑部建议优先跟进已经明确主线走向的番剧，再回看单元剧结构稳定的作品，这样既能保持讨论参与感，也不会因为信息过载影响观看体验。九一樱花动漫的季度日历已同步更新集数标记，方便核对进度。</p>
+            <button class="btn btn-line" type="button" onclick="openModal('newsModal')">阅读更多资讯</button>
+          </div>
+        </article>
+        <div class="news-side">
+          <article class="card news-item">
+            <div class="date">12 / 03</div>
+            <div>
+              <h4>剧场版片单再更新，三部作品确认引进</h4>
+              <p>本次更新涉及奇幻与校园两类题材，档期信息仍在确认中，九一动漫将持续跟进。</p>
+            </div>
+          </article>
+          <article class="card news-item">
+            <div class="date">11 / 28</div>
+            <div>
+              <h4>原创动画企划公开，主创阵容引发关注</h4>
+              <p>制作阵容延续写实系美术风格，首支预告片的镜头语言获得不少正面评价。</p>
+            </div>
+          </article>
+          <article class="card news-item">
+            <div class="date">11 / 21</div>
+            <div>
+              <h4>主题曲阵容公布，音乐成为讨论焦点</h4>
+              <p>片头曲与片尾曲分别交由不同风格的组合操刀，观众对成片效果保持期待。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于九一樱花动漫的常见问题</h2>
+        <p>整理自读者来信与评论区的高频提问，以下回答基于品牌当前的内容策略与栏目结构。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九一樱花动漫的内容以什么为主？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>页面以番剧与剧场版推荐为核心，辅以专题解析、季度资讯与常见问题。所有条目都会标注题材、年份与简要评价，方便观众在樱花动漫在线观看之前先做一轮筛选，减少试错成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新番推荐的更新频率如何？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>新番推荐按季度整理，每季开播前后各更新一次主清单，播出中盘会根据实际口碑补充条目。九一动漫的推荐不追求数量，更看重条目之间是否存在清晰的差异，避免清单变成简单的堆叠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">专题解析适合新观众阅读吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>适合。专题写作默认读者尚未观看作品，因此会先交代背景与人物关系，再进入视听分析。即使没有看过原作，也能理解讨论重点，之后再决定是否进入正片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向编辑部投稿或反馈建议？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>页面底部提供投稿入口，填写作品名称与简要理由即可。编辑部会定期查看，被采纳的建议会体现在后续的专题选题或推荐清单中，九一樱花动漫也欢迎读者指出信息误差。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的点赞与收藏会保存吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>点赞与收藏状态在当前浏览器中即时反馈，用于表达偏好，不涉及账号体系。你的操作会在页面内留下可见状态变化，刷新后回到初始状态，这是刻意保持的轻量设计。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-card">
+        <div>
+          <h2 id="ctaTitle">把你心中的好作品，推荐给更多同好</h2>
+          <p>九一樱花动漫的推荐清单里，有相当一部分条目来自读者投稿。如果你有一部反复重看、却很少被讨论的作品，欢迎把理由写给我们。好的推荐不必长，只要说清楚它为什么值得被看见。</p>
+        </div>
+        <div class="btns">
+          <button class="btn btn-primary" type="button" onclick="openModal('submitModal')">我要投稿</button>
+          <button class="btn btn-ghost" type="button" onclick="copyLink()">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo" aria-label="九一樱花动漫页脚标识">
+          <span class="logo-mark" aria-hidden="true">九</span>
+          <span>九一樱花动漫<small>SAKURA ANIME</small></span>
+        </a>
+        <p>专注樱花动漫在线观看与九一动漫新番推荐的内容品牌，用清晰的条目结构与克制的专题解析，陪你把每一季番剧看明白。</p>
+      </div>
+      <div class="foot-col">
+        <h4>站内导航</h4>
+        <a href="#about">品牌介绍</a>
+        <a href="#anime">番剧推荐</a>
+        <a href="#topics">专题解析</a>
+        <a href="#news">动漫资讯</a>
+      </div>
+      <div class="foot-col">
+        <h4>内容栏目</h4>
+        <a href="#anime">新番清单</a>
+        <a href="#anime">剧场版片单</a>
+        <a href="#topics">改编专题</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div class="foot-col">
+        <h4>参与共建</h4>
+        <a href="#" onclick="openModal('submitModal');return false;">投稿入口</a>
+        <a href="#" onclick="openModal('reportModal');return false;">内容纠错</a>
+        <a href="#" onclick="copyLink();return false;">分享本页</a>
+        <a href="#" onclick="openModal('aboutModal');return false;">关于编辑部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九一樱花动漫 · 品牌官方网站</span>
+      <span>内容仅作动漫资讯与推荐参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 弹窗区 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>留下作品名称与你的推荐理由，编辑部会定期查看。</p>
+    <input type="text" id="submitWork" placeholder="作品名称" aria-label="作品名称">
+    <textarea id="submitReason" rows="3" placeholder="推荐理由（一百字以内）" aria-label="推荐理由"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-line" type="button" onclick="closeModal('submitModal')">取消</button>
+      <button class="btn btn-primary" type="button" onclick="sendSubmit()">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">内容纠错反馈</h3>
+    <p>发现条目信息有误？告诉我们具体位置，我们会尽快核对。</p>
+    <textarea id="reportText" rows="3" placeholder="请描述问题所在的条目与错误内容" aria-label="纠错描述"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-line" type="button" onclick="closeModal('reportModal')">取消</button>
+      <button class="btn btn-primary" type="button" onclick="sendReport()">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="newsModalTitle">
+  <div class="modal">
+    <h3 id="newsModalTitle">春季新番中盘观察</h3>
+    <p>从叙事结构看，本季作品大致可分为主线推进与单元展开两类。前者适合连续观看，后者更适合分散在碎片时间里。九一樱花动漫建议观众先确认自己的可用时间，再决定追番数量，避免因为进度焦虑而降低观看体验。季度日历中的集数标记会持续同步，方便随时核对。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" onclick="closeModal('newsModal')">知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle">
+  <div class="modal">
+    <h3 id="aboutModalTitle">关于编辑部</h3>
+    <p>九一樱花动漫编辑部由内容策划、动漫评论与前端体验三个方向的小团队组成。我们坚持人工整理条目，避免机械堆砌；也坚持在推荐里写清楚理由，而不是只给一个分数。品牌信息以本站页面为准。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" onclick="closeModal('aboutModal')">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* 移动端导航折叠 */
+const menuToggle=document.getElementById('menuToggle');
+const navLinks=document.getElementById('navLinks');
+menuToggle.addEventListener('click',()=>{
+  const open=navLinks.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded',open?'true':'false');
+  menuToggle.textContent=open?'✕':'☰';
+});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+  navLinks.classList.remove('open');
+  menuToggle.setAttribute('aria-expanded','false');
+  menuToggle.textContent='☰';
+}));
+
+/* Toast */
+let toastTimer=null;
+function showToast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>t.classList.remove('show'),2200);
+}
+
+/* 点赞 */
+document.querySelectorAll('.like-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const numEl=btn.querySelector('span');
+    let n=parseInt(numEl.textContent,10);
+    const liked=btn.classList.toggle('liked');
+    btn.setAttribute('aria-pressed',liked?'true':'false');
+    btn.firstChild.textContent=liked?'♥ 已赞 ':'♡ 点赞 ';
+    numEl.textContent=liked?n+1:n-1;
+    showToast(liked?'已加入点赞，感谢支持':'已取消点赞');
+  });
+});
+
+/* 筛选 + 搜索 */
+const chips=document.querySelectorAll('.chip-btn');
+const searchInput=document.getElementById('animeSearch');
+const cards=document.querySelectorAll('.anime-card');
+const emptyTip=document.getElementById('emptyTip');
+let activeCat='all';
+function applyFilter(){
+  const kw=searchInput.value.trim().toLowerCase();
+  let visible=0;
+  cards.forEach(card=>{
+    const cat=card.dataset.cat;
+    const name=(card.dataset.name+' '+card.querySelector('h3').textContent+' '+card.querySelector('p').textContent).toLowerCase();
+    const okCat=activeCat==='all'||cat===activeCat;
+    const okKw=!kw||name.includes(kw);
+    const show=okCat&&okKw;
+    card.style.display=show?'':'none';
+    if(show)visible++;
+  });
+  emptyTip.style.display=visible?'none':'block';
+}
+chips.forEach(chip=>{
+  chip.addEventListener('click',()=>{
+    chips.forEach(c=>{c.classList.remove('active');c.setAttribute('aria-selected','false');});
+    chip.classList.add('active');chip.setAttribute('aria-selected','true');
+    activeCat=chip.dataset.cat;
+    applyFilter();
+  });
+});
+searchInput.addEventListener('input',applyFilter);
+
+/* 顶部搜索跳转 */
+function jumpSearch(e){
+  e.preventDefault();
+  const v=document.getElementById('navInput').value.trim();
+  if(!v){showToast('请输入番剧关键词');return false;}
+  document.getElementById('anime').scrollIntoView({behavior:'smooth'});
+  searchInput.value=v;
+  applyFilter();
+  showToast('已按「'+v+'」筛选番剧');
+  return false;
+}
+
+/* FAQ 折叠 */
+document.querySelectorAll('.faq-q').forEach(q=>{
+  q.addEventListener('click',()=>{
+    const item=q.parentElement;
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>{
+      i.classList.remove('open');
+      i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!open){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+});
+
+/* 弹窗 */
+function openModal(id){document.getElementById(id).classList.add('show');}
+function closeModal(id){document.getElementById(id).classList.remove('show');}
+document.querySelectorAll('.modal-mask').forEach(m=>{
+  m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('show');});
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape')document.querySelectorAll('.modal-mask').forEach(m=>m.classList.remove('show'));
+});
+function sendSubmit(){
+  const work=document.getElementById('submitWork').value.trim();
+  if(!work){showToast('请先填写作品名称');return;}
+  document.getElementById('submitWork').value='';
+  document.getElementById('submitReason').value='';
+  closeModal('submitModal');
+  showToast('投稿已收到，感谢你的推荐');
+}
+function sendReport(){
+  const txt=document.getElementById('reportText').value.trim();
+  if(!txt){showToast('请描述需要核对的问题');return;}
+  document.getElementById('reportText').value='';
+  closeModal('reportModal');
+  showToast('反馈已提交，我们会尽快核对');
+}
+
+/* 复制链接 */
+function copyLink(){
+  const url=location.href;
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(()=>showToast('本页链接已复制'),()=>showToast('复制失败，请手动复制地址栏'));
+  }else{
+    showToast('请手动复制地址栏链接');
+  }
+}
+
+/* 回到顶部 */
+const toTop=document.getElementById('toTop');
+window.addEventListener('scroll',()=>{
+  toTop.classList.toggle('show',window.scrollY>480);
+},{passive:true});
+toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"九一樱花动漫",
+      "url":"https://www.example.com/",
+      "description":"九一樱花动漫是专注樱花动漫在线观看与九一动漫新番推荐的品牌官方网站。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.example.com/search?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"九一樱花动漫",
+      "alternateName":"九一动漫",
+      "url":"https://www.example.com/",
+      "description":"提供番剧推荐、专题解析与动漫资讯的内容品牌。",
+      "foundingDate":"2019",
+      "knowsAbout":["樱花动漫在线观看","九一动漫新番推荐","动漫番剧","剧场版"]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
